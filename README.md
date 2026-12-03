@@ -1,7 +1,7 @@
 # GenSignalP
 
-GenSignalP: signal peptide prediction with frozen protein language models and decoupled context windows
-
+**GenSignalP: signal peptide prediction with frozen protein language models and decoupled context windows
+**
 By Ning Zhang, Sijie Yao, Gen Li, Dongliang Liu, Long Fan, Huiming Ge
 
 GenSignalP predicts the signal peptide type (NO_SP, Sec/SPI, Sec/SPII, Tat/SPI, Tat/SPII, Sec/SPIII) and the cleavage site of a protein sequence, given its kingdom (Eukarya, Gram-negative, Gram-positive or Archaea). Three protein language models (ProtT5-XL, ESM-2-3B and ProstT5) stay frozen throughout. Each is combined with 14 decoupled pairs of prediction window W and context window C, which gives 42 BiLSTM-CRF components. Per-kingdom learned soft-voting weights merge the components into a single CRF, and Viterbi decoding gives the prediction.
