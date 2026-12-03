@@ -1,4 +1,5 @@
-# GenSignalP: signal peptide prediction with frozen protein language models and decoupled context windows
+# GenSignalP
+GenSignalP: signal peptide prediction with frozen protein language models and decoupled context windows
 
 By Ning Zhang, Sijie Yao, Gen Li, Dongliang Liu, Long Fan, Huiming Ge
 
