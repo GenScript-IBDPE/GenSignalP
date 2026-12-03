@@ -1,0 +1,259 @@
+contrast	encoder	comparison	kingdom	sp_type	metric	n	delta	holm_significant
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	EUKARYA	SP	MCC1	2040	0.0010426580612687975	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	EUKARYA	SP	CS_recall	2040	0.01339869281045758	1
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	EUKARYA	SP	CS_precision	2040	0.01186332644130006	1
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	SP	MCC1	356	0.005330368935164809	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	SP	MCC2	356	0.00745882380114371	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	SP	CS_recall	356	0.010299625468164764	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	SP	CS_precision	356	0.01003104117957776	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	LIPO	MCC1	1087	0.0022439496724361296	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	LIPO	MCC2	1087	0.003296694317046489	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	LIPO	CS_recall	1087	0.0018399264029438367	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	LIPO	CS_precision	1087	0.0021733603070013263	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TAT	MCC1	313	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TAT	MCC2	313	0.0005807702159938977	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TAT	CS_recall	313	0.028753993610223683	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TAT	CS_precision	313	0.02905765527756421	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TATLIPO	MCC1	19	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TATLIPO	MCC2	19	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TATLIPO	CS_recall	19	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	TATLIPO	CS_precision	19	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	PILIN	MCC1	56	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	PILIN	MCC2	56	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	PILIN	CS_recall	56	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	NEGATIVE	PILIN	CS_precision	56	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	SP	MCC1	142	0.005718859773981677	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	SP	MCC2	142	0.016296678512919716	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	SP	CS_recall	142	-0.0046948356807511304	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	SP	CS_precision	142	0.006990883421695515	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	LIPO	MCC1	516	0.0058870450693842	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	LIPO	MCC2	516	0.007179737353016469	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	LIPO	CS_recall	516	0.003229974160206761	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	LIPO	CS_precision	516	0.003312524057546118	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TAT	MCC1	39	0.005475972879618984	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TAT	MCC2	39	0.010285868079635052	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TAT	CS_recall	39	0.008547008547008572	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TAT	CS_precision	39	0.011494252873563204	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TATLIPO	MCC1	8	0.09968964739109276	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TATLIPO	MCC2	8	0.09518455002692905	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TATLIPO	CS_recall	8	0.16666666666666663	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	TATLIPO	CS_precision	8	0.02813852813852813	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	PILIN	MCC1	4	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	PILIN	MCC2	4	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	PILIN	CS_recall	4	0.0	0
+leave_one_out	ProtT5-XL	all42 - pool without ProtT5-XL	POSITIVE	PILIN	CS_precision	4	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	EUKARYA	SP	MCC1	2040	0.0015113026918861516	1
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	EUKARYA	SP	CS_recall	2040	0.012091503267973924	1
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	EUKARYA	SP	CS_precision	2040	0.010415325044530244	1
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	SP	MCC1	356	-0.003324623328989418	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	SP	MCC2	356	-0.0002993022526917022	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	SP	CS_recall	356	-0.002808988764045006	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	SP	CS_precision	356	0.0001369477814361364	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	LIPO	MCC1	1087	-0.001007708153674014	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	LIPO	MCC2	1087	-0.0014979458488812991	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	LIPO	CS_recall	1087	-0.00030665440049071346	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	LIPO	CS_precision	1087	-0.0014695965716826631	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TAT	MCC1	313	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TAT	MCC2	313	-0.0005807702159938977	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TAT	CS_recall	313	0.013844515441959526	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TAT	CS_precision	313	0.012811918797605126	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TATLIPO	MCC1	19	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TATLIPO	MCC2	19	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TATLIPO	CS_recall	19	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	TATLIPO	CS_precision	19	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	PILIN	MCC1	56	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	PILIN	MCC2	56	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	PILIN	CS_recall	56	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	NEGATIVE	PILIN	CS_precision	56	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	SP	MCC1	142	0.0037566246571066886	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	SP	MCC2	142	0.0019370092264887617	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	SP	CS_recall	142	0.021126760563380365	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	SP	CS_precision	142	0.011654381910535139	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	LIPO	MCC1	516	-0.0009309386246392215	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	LIPO	MCC2	516	0.0022701883959623803	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	LIPO	CS_recall	516	-0.0006459948320413078	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	LIPO	CS_precision	516	0.0025810195956876836	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TAT	MCC1	39	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TAT	MCC2	39	0.014971156436011657	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TAT	CS_recall	39	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TAT	CS_precision	39	0.016870596959584705	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TATLIPO	MCC1	8	0.09968964739109276	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TATLIPO	MCC2	8	0.08069678406714498	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TATLIPO	CS_recall	8	0.16666666666666663	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	TATLIPO	CS_precision	8	-0.003607503607503615	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	PILIN	MCC1	4	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	PILIN	MCC2	4	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	PILIN	CS_recall	4	0.0	0
+leave_one_out	ESM-2-3B	all42 - pool without ESM-2-3B	POSITIVE	PILIN	CS_precision	4	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	EUKARYA	SP	MCC1	2040	-0.0006519140698912906	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	EUKARYA	SP	CS_recall	2040	-0.0063725490196078205	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	EUKARYA	SP	CS_precision	2040	-0.006515617889938041	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	SP	MCC1	356	0.009318719756258531	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	SP	MCC2	356	0.006279519054144478	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	SP	CS_recall	356	0.009363295880149836	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	SP	CS_precision	356	-0.007764237480779701	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	LIPO	MCC1	1087	2.8601997924870837e-05	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	LIPO	MCC2	1087	0.004280890305477514	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	LIPO	CS_recall	1087	-0.0006133088009813159	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	LIPO	CS_precision	1087	0.005042076609879098	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TAT	MCC1	313	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TAT	MCC2	313	0.0011615404319877953	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TAT	CS_recall	313	-0.007454739084132078	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TAT	CS_precision	313	-0.005691265287882108	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TATLIPO	MCC1	19	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TATLIPO	MCC2	19	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TATLIPO	CS_recall	19	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	TATLIPO	CS_precision	19	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	PILIN	MCC1	56	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	PILIN	MCC2	56	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	PILIN	CS_recall	56	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	NEGATIVE	PILIN	CS_precision	56	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	SP	MCC1	142	-0.01149185663605612	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	SP	MCC2	142	-0.0012237040214859718	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	SP	CS_recall	142	-0.025821596244131495	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	SP	CS_precision	142	-0.011261865781930891	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	LIPO	MCC1	516	0.0029181520559998786	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	LIPO	MCC2	516	-0.005360146905308727	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	LIPO	CS_recall	516	0.0025839793281653423	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	LIPO	CS_precision	516	-0.0058436772266843295	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TAT	MCC1	39	0.04986919682537383	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TAT	MCC2	39	0.04690735171918703	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TAT	CS_recall	39	-0.008547008547008517	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TAT	CS_precision	39	-0.0725022104332449	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TATLIPO	MCC1	8	-0.19937929478218563	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TATLIPO	MCC2	8	-0.21501486287994787	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TATLIPO	CS_recall	8	-0.33333333333333337	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	TATLIPO	CS_precision	8	-0.11154401154401161	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	PILIN	MCC1	4	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	PILIN	MCC2	4	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	PILIN	CS_recall	4	0.0	0
+leave_one_out	ProstT5	all42 - pool without ProstT5	POSITIVE	PILIN	CS_precision	4	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	EUKARYA	SP	MCC1	2040	0.0009357715681159728	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	EUKARYA	SP	CS_recall	2040	0.0019607843137254832	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	EUKARYA	SP	CS_precision	2040	0.0016765408887874367	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	SP	MCC1	356	-0.002646955101071047	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	SP	MCC2	356	-0.0015502097844315443	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	SP	CS_recall	356	-0.004681647940074973	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	SP	CS_precision	356	-0.005302676085888858	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	LIPO	MCC1	1087	-0.0012958673617716743	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	LIPO	MCC2	1087	-0.0015057721520906897	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	LIPO	CS_recall	1087	-0.0009199632014719183	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	LIPO	CS_precision	1087	-0.00090703295022454	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TAT	MCC1	313	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TAT	MCC2	313	-0.0005807702159938977	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TAT	CS_recall	313	0.018104366347177825	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TAT	CS_precision	313	0.01700479091500562	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TATLIPO	MCC1	19	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TATLIPO	MCC2	19	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TATLIPO	CS_recall	19	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	TATLIPO	CS_precision	19	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	PILIN	MCC1	56	0.025892761504882178	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	PILIN	MCC2	56	0.02497855975692931	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	PILIN	CS_recall	56	0.04761904761904767	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	NEGATIVE	PILIN	CS_precision	56	0.000887189483680717	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	SP	MCC1	142	-0.0018639454915375664	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	SP	MCC2	142	-0.0006118748129870788	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	SP	CS_recall	142	-0.0046948356807511304	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	SP	CS_precision	142	0.0020366893163978883	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	LIPO	MCC1	516	-0.0017200177745425593	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	LIPO	MCC2	516	-0.008020601604337707	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	LIPO	CS_recall	516	-0.0012919896640827266	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	LIPO	CS_precision	516	-0.004583628161481501	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TAT	MCC1	39	0.04986919682537383	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TAT	MCC2	39	0.04690735171918703	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TAT	CS_recall	39	0.008547008547008572	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TAT	CS_precision	39	-0.046861184792219235	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TATLIPO	MCC1	8	-0.19937929478218563	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TATLIPO	MCC2	8	-0.24125776973203839	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TATLIPO	CS_recall	8	-0.33333333333333337	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	TATLIPO	CS_precision	8	-0.155988455988456	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	PILIN	MCC1	4	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	PILIN	MCC2	4	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	PILIN	CS_recall	4	0.0	0
+single_encoder	ProtT5-XL	all42 - pool with only ProtT5-XL	POSITIVE	PILIN	CS_precision	4	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	EUKARYA	SP	MCC1	2040	0.001786504710896919	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	EUKARYA	SP	CS_recall	2040	0.007189542483660216	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	EUKARYA	SP	CS_precision	2040	0.005924229412301529	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	SP	MCC1	356	0.025298923615990954	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	SP	MCC2	356	0.025810045553301575	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	SP	CS_recall	356	0.0252808988764045	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	SP	CS_precision	356	-8.981019988896222e-05	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	LIPO	MCC1	1087	0.004168881540547176	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	LIPO	MCC2	1087	0.01186520447739714	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	LIPO	CS_recall	1087	0.0036798528058877844	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	LIPO	CS_precision	1087	0.011153543580815994	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TAT	MCC1	313	0.0007111211101840098	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TAT	MCC2	313	0.0017734700896289146	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TAT	CS_recall	313	-0.018104366347177825	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TAT	CS_precision	313	-0.01698178926545879	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TATLIPO	MCC1	19	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TATLIPO	MCC2	19	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TATLIPO	CS_recall	19	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	TATLIPO	CS_precision	19	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	PILIN	MCC1	56	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	PILIN	MCC2	56	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	PILIN	CS_recall	56	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	NEGATIVE	PILIN	CS_precision	56	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	SP	MCC1	142	0.020843547562053755	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	SP	MCC2	142	0.03738857242731175	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	SP	CS_recall	142	-0.009389671361502372	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	SP	CS_precision	142	0.00536024375410471	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	LIPO	MCC1	516	0.016447825803894367	1
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	LIPO	MCC2	516	0.005872468443914758	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	LIPO	CS_recall	516	0.012273901808785515	1
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	LIPO	CS_precision	516	-0.0010690743973783556	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TAT	MCC1	39	0.04986919682537383	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TAT	MCC2	39	0.08192043795206538	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TAT	CS_recall	39	-0.01709401709401709	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TAT	CS_precision	39	-0.0380783966990863	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TATLIPO	MCC1	8	-0.19937929478218563	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TATLIPO	MCC2	8	-0.15755812532230484	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TATLIPO	CS_recall	8	-0.33333333333333337	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	TATLIPO	CS_precision	8	-0.018259518259518326	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	PILIN	MCC1	4	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	PILIN	MCC2	4	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	PILIN	CS_recall	4	0.0	0
+single_encoder	ESM-2-3B	all42 - pool with only ESM-2-3B	POSITIVE	PILIN	CS_precision	4	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	EUKARYA	SP	MCC1	2040	0.005772724453434019	1
+single_encoder	ProstT5	all42 - pool with only ProstT5	EUKARYA	SP	CS_recall	2040	0.06584967320261437	1
+single_encoder	ProstT5	all42 - pool with only ProstT5	EUKARYA	SP	CS_precision	2040	0.059387207662019104	1
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	SP	MCC1	356	-0.005326769369473627	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	SP	MCC2	356	0.004840484245688947	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	SP	CS_recall	356	0.009363295880149836	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	SP	CS_precision	356	0.029402187358069987	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	LIPO	MCC1	1087	0.004042816004492744	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	LIPO	MCC2	1087	0.0028056512975624948	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	LIPO	CS_recall	1087	0.004293161606868989	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	LIPO	CS_precision	1087	-0.0013158673284606737	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TAT	MCC1	313	0.0007111211101840098	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TAT	MCC2	313	3.017098614033209e-05	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TAT	CS_recall	313	0.07454739084132056	1
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TAT	CS_precision	313	0.07182956986334865	1
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TATLIPO	MCC1	19	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TATLIPO	MCC2	19	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TATLIPO	CS_recall	19	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	TATLIPO	CS_precision	19	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	PILIN	MCC1	56	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	PILIN	MCC2	56	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	PILIN	CS_recall	56	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	NEGATIVE	PILIN	CS_precision	56	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	SP	MCC1	142	0.02668924575538112	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	SP	MCC2	142	0.01908337588165865	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	SP	CS_recall	142	0.03521126760563387	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	SP	CS_precision	142	0.015346519615553111	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	LIPO	MCC1	516	0.000984013210723944	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	LIPO	MCC2	516	0.007360091850168837	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	LIPO	CS_recall	516	0.0012919896640827266	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	LIPO	CS_precision	516	0.006479091128678061	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TAT	MCC1	39	0.027575011367695912	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TAT	MCC2	39	0.051130323461473615	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TAT	CS_recall	39	-0.06837606837606836	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TAT	CS_precision	39	-0.09393152885922629	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TATLIPO	MCC1	8	0.09968964739109276	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TATLIPO	MCC2	8	0.1068817419885556	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TATLIPO	CS_recall	8	0.16666666666666663	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	TATLIPO	CS_precision	8	0.051948051948051965	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	PILIN	MCC1	4	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	PILIN	MCC2	4	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	PILIN	CS_recall	4	0.0	0
+single_encoder	ProstT5	all42 - pool with only ProstT5	POSITIVE	PILIN	CS_precision	4	0.0	0
