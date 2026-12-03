@@ -1,0 +1,122 @@
+# GenSignalP training and prediction (pseudocode)
+# Details: Sections 2.1, 2.4-2.6 of the paper and Supplementary Sections S1.1-S1.8.
+#
+# Data       : SignalP 6.0 training set, 20,290 sequences with kingdom, SP type and per-residue labels of the first
+#              70 residues; three homology partitions (folds). Context beyond 70 residues comes from the full UniProt
+#              sequence and is read only by the encoders, never scored.
+# Labels     : I, O, M (non-signal) and S, L, T, P (signal region of Sec/SPI, Sec/SPII, Tat, Sec/SPIII)
+# Kingdom    : EUKARYA, NEGATIVE (Gram-), POSITIVE (Gram+), ARCHAEA; supplied by the user
+# Encoders   : ProtT5-XL, ESM-2-3B, ProstT5; frozen throughout (no parameter update, no adapter), eval mode, FP16
+# Windows    : W in {50, 60, 70}, C in {W, 70, 100, 150, 200} -> 14 unique (W, C) pairs
+# Components : 3 encoders x 14 (W, C) pairs = 42 BiLSTM-CRF heads
+
+# using a frozen protein language model to get per-residue embeddings from the first C residues
+function read_embedding(encoder, sequence, C)
+    x = sequence[1 .. min(C, length(sequence))]
+    H = encoder.last_hidden_state(x)                # special tokens removed; no gradient
+    return H
+end function
+
+# the head runs on the first 70 positions only: real embeddings for positions 1..W, zeros for W+1..70
+function window_input(H, W, sequence)
+    n = min(70, length(sequence))
+    X = zeros(n, dim(H))
+    X[1 .. min(W, n)] = H[1 .. min(W, n)]
+    return X
+end function
+
+# one component: BiLSTM-CRF sequence-labeling head
+function component_emissions(X, kingdom, hp)
+    k = KingdomEmbedding(kingdom)                   # learnable, 16-dimensional, repeated at every position
+    h = Activation(Linear(Concatenate(X, k)))       # Activation: relu / gelu / silu / mish (searched)
+    h = BiLSTM(h, hidden = hp.hidden, layers = hp.lstm_layers, dropout = hp.dropout)
+    h = Activation(Linear(Dropout(h)))
+    E = Linear(h)                                   # emission scores for the 7 labels
+    return E
+end function
+# training loss = CRF negative log-likelihood of the true label path (transition, start and end parameters learned)
+
+# hyperparameter search (Optuna) for one base configuration of one encoder within one outer fold
+function tune(encoder, (W, C), train_folds)
+    inner_val = one fold of train_folds; inner_train = the other fold
+    for each trial:
+        hp = TPE_sample(search_space)               # Supplementary Table S1-3
+        train head on inner_train for 10 epochs; median pruning after 4 warm-up steps
+        score = detection MCC (pooled over kingdoms) + mean MCC2 of Sec/SPI, Sec/SPII, Tat/SPI + Sec/SPI CS@0 recall
+                on inner_val
+    return hp with the highest score
+end function
+
+# training one component with fixed hyperparameters
+function train_component(encoder, (W, C), hp, train_folds, seed)
+    early_stop_set = random 15% of train_folds; fit_set = the rest
+    for epoch = 1 to 15:
+        train on fit_set (CRF loss)
+        keep the head with the lowest CRF loss on early_stop_set
+    end for
+    return head
+end function
+
+# nested cross-validation on the benchmark dataset
+for outer test fold o in {1, 2, 3}:
+    train_folds = the two other folds               # fold o is never used for tuning, training or weight learning
+    for each encoder e:
+        for (W, C) in {(50, 50), (60, 60), (70, 70), (70, 200)}:      # 4 base configurations per encoder, 12 in total
+            hp[e, (W, C), o] = tune(e, (W, C), train_folds)
+        other 10 (W, C) pairs of encoder e reuse hp[e, (70, 70), o] and train their own heads on their own embeddings
+    for each component i = (e, (W, C)), seed s in {1, 2, 3}:
+        head = train_component(e, (W, C), hp, train_folds, s)
+        save emission scores E_i on fold o and the CRF transition / start / end parameters of the head
+end for
+# concatenating the three outer folds gives out-of-fold emissions for all 20,290 sequences
+
+# learned per-kingdom soft voting: merge the 42 components into a single CRF
+function merge(w, components)
+    E     = sum_i w_i * E_i
+    trans = sum_i w_i * trans_i; start = sum_i w_i * start_i; end = sum_i w_i * end_i
+    return CRF(E, trans, start, end)
+end function
+
+function learn_softvote_weights(kingdom K, out-of-fold emissions and labels of the proteins of kingdom K, lambda = 1.0)
+    theta = zeros(42)
+    optimizer = Adam(theta, learning_rate = 0.1)
+    repeat 300 full-batch steps:
+        w = softmax(theta)
+        NLL = mean negative log-likelihood of the true labels under merge(w, components)
+        H = - sum_i w_i * log(w_i)                  # entropy of the weight distribution
+        minimize NLL - lambda * H                   # gradient reaches theta through the weighted emissions
+                                                    # (transition / start / end are merged with the current w held fixed)
+    return softmax(theta)
+end function
+# benchmark evaluation: for outer fold o, w_K is learned on the out-of-fold emissions of the two other folds and
+# applied to the emissions of fold o
+
+# decoding the label path into SP type and cleavage site
+function decode(path, sequence)
+    n = length of the leading run of signal labels (S, L, T, P) in path
+    if n == 0: return (NO_SP, none)
+    type = {S: Sec/SPI, L: Sec/SPII, T: Tat/SPI, P: Sec/SPIII}[path[1]]
+    cs = n                                          # cleavage site = last residue of the signal peptide
+    # Tat pathway: deterministic lipobox criterion (PROSITE PS51257), uses only the sequence and the predicted site
+    if type == Tat/SPI:
+        # sites c (10 <= c <= 44) whose next residue c + 1 is the Cys of {DERK}(6)-[LVIMFWSTAG](2)-[LIVMFYSTAGCQ]-[AGS]-C
+        candidates = lipobox_sites(sequence)
+        if candidates is not empty:
+            type = Tat/SPII; cs = the candidate closest to cs
+    return (type, cs)
+end function
+
+# deployed model (used on the independent dataset and the 57 structural candidates)
+for each outer fold o:                              # one member per fold, reusing hp[., ., o]
+    for each component i:
+        train on all training data (three folds); number of epochs = median of the early-stopping epochs of
+        its three seeds in fold o
+# 3 members x 42 components = 126 heads; w_K learned on the out-of-fold emissions of all three folds
+
+function predict(sequence, kingdom K)
+    for each component i = (e, (W, C)):
+        X_i = window_input(read_embedding(e, sequence, C), W, sequence)
+        E_i = mean over the 3 members of component_emissions(X_i, K, member)   # CRF parameters averaged likewise
+    path = Viterbi(merge(w_K, components))
+    return decode(path, sequence)
+end function
