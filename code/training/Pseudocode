@@ -1,14 +1,4 @@
 # GenSignalP training and prediction (pseudocode)
-# Details: Sections 2.1, 2.4-2.6 of the paper and Supplementary Sections S1.1-S1.8.
-#
-# Data       : SignalP 6.0 training set, 20,290 sequences with kingdom, SP type and per-residue labels of the first
-#              70 residues; three homology partitions (folds). Context beyond 70 residues comes from the full UniProt
-#              sequence and is read only by the encoders, never scored.
-# Labels     : I, O, M (non-signal) and S, L, T, P (signal region of Sec/SPI, Sec/SPII, Tat, Sec/SPIII)
-# Kingdom    : EUKARYA, NEGATIVE (Gram-), POSITIVE (Gram+), ARCHAEA; supplied by the user
-# Encoders   : ProtT5-XL, ESM-2-3B, ProstT5; frozen throughout (no parameter update, no adapter), eval mode, FP16
-# Windows    : W in {50, 60, 70}, C in {W, 70, 100, 150, 200} -> 14 unique (W, C) pairs
-# Components : 3 encoders x 14 (W, C) pairs = 42 BiLSTM-CRF heads
 
 # using a frozen protein language model to get per-residue embeddings from the first C residues
 function read_embedding(encoder, sequence, C)
