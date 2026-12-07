@@ -1,23 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Figure 4: ablation and interpretability (benchmark dataset = SignalP 6.0 training set, nested cross-validation).
-
-  (a) Encoder ablations: heat map of paired differences in 43 cells (kingdom x SP type x metric) of Eukarya,
-      Gram-negative and Gram-positive bacteria. Top three rows: leave-one-encoder-out (all42 - pool without that
-      encoder); bottom three rows: single encoder (all42 - pool with only that encoder). Colour = mean difference over
-      three seeds; black dot = significant after Holm correction within the 43-test family.
-      Eukaryotes have only NO_SP and Sec/SPI, so their MCC2 equals MCC1 and is not shown; Archaea are not shown.
-  (b) Soft-voting weights of the deployed model for the 42 components in each kingdom, as multiples of the uniform
-      value 1/42 on a log colour scale; right column = max/min weight ratio.
-  (c) Left: CS@0 recall of the three component pools (all42 / fair15 = C <= 70 / long15 = C > 70) for Sec/SPI
-      (three-seed means). Right: mean weight per component in each context window C, as a multiple of 1/42, using the
-      all42 weights averaged over the three outer folds of nested cross-validation.
-
-Input : code/analysis/source_data/Figure4*.tsv (summary statistics; the per-protein predictions on the benchmark
-        dataset are not part of this release)
-Output: output/Figure4.{pdf,png}
-
-Usage: python code/analysis/Figure4.py
-"""
 import os
 
 import matplotlib.pyplot as plt
