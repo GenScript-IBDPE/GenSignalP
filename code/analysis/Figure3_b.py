@@ -1,17 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Figure 3b: signal segment-body contact depth of the 57 candidates, split into non-SP and SP groups by each method's
-own predictions, with the Mann-Whitney AUC and two-sided p value.
-
-Contact count = number of heavy-atom pairs within 5.0 A between the signal segment (residue 1 to the SignalP 6.0
-cleavage site) and the protein body of a predicted full-length structure. Contact depth = arithmetic mean of the counts
-from AlphaFold2, AlphaFold3 and OpenDDE (with MSA). AUC = U / (n_nonSP * n_SP).
-SignalP 6.0 is not shown: it predicts all 57 candidates as signal peptides.
-
-Input : Dataset/Structure/Structure57.tsv
-Output: output/Figure3_b.{pdf,png}, output/Figure3_b.tsv
-
-Usage: python code/analysis/Figure3_b.py
-"""
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy.stats import mannwhitneyu
