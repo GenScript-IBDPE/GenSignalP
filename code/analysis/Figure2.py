@@ -1,16 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Figure 2: forest plot of CS@0 recall differences (GenSignalP - competitor) on the independent dataset.
-
-Input : Dataset/Independent/Independent688.tsv (the four Sec/SPI subsets)
-Output: output/Figure2.{pdf,png}, output/Figure2.tsv
-
-For each subset, the differences against the four existing methods (SignalP 6.0, PEFT-SP, TSignal, USPNet) get
-per-protein paired bootstrap 95% CIs and p values (N = 2000); the four p values of a subset form one Holm family.
-The pooled-bacteria row (Gram- + Gram+) is its own family. Archaea are reported only (no Holm correction).
-b : c = number of proteins hit only by GenSignalP : only by the competitor.
-
-Usage: python code/analysis/Figure2.py
-"""
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.lines import Line2D
