@@ -1,14 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Figure 3a: numbers of the 57 structure-based false-positive candidates predicted as non-signal peptides (NO_SP)
-by the five methods. Bars are counts; error bars are bootstrap 95% CIs of the counts (per-protein resampling, N = 2000).
-
-Input : Dataset/Structure/Structure57.tsv
-Output: output/Figure3_a.{pdf,png}, output/Figure3_a.tsv
-
-SignalP 6.0 predicts all 57 as signal peptides by construction of the candidate set (Section 2.3 of the paper).
-
-Usage: python code/analysis/Figure3_a.py
-"""
 import matplotlib.pyplot as plt
 
 import common as S
