@@ -1,14 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Shared helpers for the figure scripts: paths, data loading, statistics, number formatting and figure style.
-
-Statistics follow Section 2.6 and Supplementary Section S1.6 of the paper:
-  * per-protein paired bootstrap, N = 2000 resamples, 95% percentile interval,
-    two-sided p = min(1, 2 * min(Pr[d* <= 0], Pr[d* >= 0]));
-  * proteins are sorted by accession before resampling and every call starts a new
-    np.random.RandomState(12345), so a given comparison on a given protein set always gets the same interval;
-  * Holm step-down correction within a correction family.
-Numbers shown in the figures are rounded half up (0.0625 -> 0.063), as in the paper.
-"""
 import csv
 import os
 from decimal import Decimal, ROUND_HALF_UP
